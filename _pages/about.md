@@ -9,13 +9,31 @@ redirect_from:
 ---
 
 <div class="hero reveal">
-  <p class="hero__eyebrow">Robot Learning &middot; Vision-Language-Action</p>
+  <p class="hero__eyebrow">Robot Learning &middot; Human-Robot Collaboration</p>
   <h1 class="hero__name">Tingting Du</h1>
   <p class="hero__lede">
-    B.S. student in <strong>Computer Science</strong> at the
-    <strong>University of Wisconsin&ndash;Madison</strong>. I build robot learning systems
-    that connect language, perception, and physical action &mdash; currently on
-    <strong>trimanual manipulation</strong> in the RT&sup2; Lab.
+    I'm a B.S. Candidate in Computer Science at the <strong>University of Wisconsin&ndash;Madison</strong>,
+    expected to graduate in <strong>Spring 2027</strong>. Before Madison I was a visiting student in
+    Computer Science at <strong>UC Berkeley</strong>, and I began my studies in Linguistics at
+    <strong>Ningbo University</strong>.
+  </p>
+
+  <p class="hero__lede">
+    I currently work with <a href="https://www.cs.wisc.edu/staff/hagenow-mike/">Prof. Mike Hagenow</a>
+    in the <a href="https://wisc-rt2.github.io/">Robot Teaching and Teaming (RT&sup2;) Lab</a> at
+    UW&ndash;Madison on <strong>trimanual manipulation</strong>. Previously I've been fortunate to work with
+    <a href="https://www.ang-li.com/">Prof. Ang Li</a> in the <strong>CASE Lab</strong> at the
+    University of Maryland on world action models and Vision-Language-Action models, with
+    <a href="http://www.meng-jiang.com/">Prof. Meng Jiang</a> at the
+    <strong>University of Notre Dame</strong> on student modeling and question generation, and with
+    <a href="https://alanesuhr.com/">Prof. Alane Suhr</a> at
+    <strong>Berkeley AI Research</strong> on situated language understanding.
+  </p>
+
+  <p class="hero__lede">
+    I am applying to <strong>Fall 2027 PhD</strong> programs in robotics and actively seeking
+    <strong>Summer 2027</strong> research internship opportunities, particularly in foundation
+    models, AI agents, and robotics. Please get in touch!
   </p>
   <ul class="hero__chips">
     <li><i class="fas fa-flask"></i> RT&sup2; Lab, UW&ndash;Madison</li>
@@ -173,27 +191,6 @@ redirect_from:
   </article>
 
 </div>
-
-## About
-
-<p>
-  I am an undergraduate at the <strong>University of Wisconsin&ndash;Madison</strong>, studying
-  Computer Science. Before Madison I was a visiting student in Computer Science
-  at <strong>UC Berkeley</strong>, and I began my studies in Linguistics at
-  <strong>Ningbo University</strong>.
-</p>
-
-<p>
-  I currently work with <a href="https://www.cs.wisc.edu/staff/hagenow-mike/">Prof. Mike Hagenow</a>
-  in the <a href="https://wisc-rt2.github.io/">Robot Teaching and Teaming (RT&sup2;) Lab</a> at
-  UW&ndash;Madison on <strong>trimanual manipulation</strong>. Previously I've been fortunate to work with
-  <a href="https://www.ang-li.com/">Prof. Ang Li</a> in the <strong>CASE Lab</strong> at the
-  University of Maryland on world action models and Vision-Language-Action models, with
-  <a href="http://www.meng-jiang.com/">Prof. Meng Jiang</a> at the
-  <strong>University of Notre Dame</strong> on student modeling and question generation, and with
-  <a href="https://alanesuhr.com/">Prof. Alane Suhr</a> at
-  <strong>Berkeley AI Research</strong> on situated language understanding.
-</p>
 
 ## Research Focus
 
